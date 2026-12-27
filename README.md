@@ -2,7 +2,7 @@
 
 Code and logs for the series *Signs of Amplitudes in the Amplituhedron*.
 
-**Paper:** *Sign Alternation of the Six-Point Amplitude in the Amplituhedron at One and Two Loops*, [alphaXiv](https://www.alphaxiv.org/abs/2612.sign-alternation-six-point-amplitude-amplituhedron) (27 December 2026). It joins Parts I and II.
+**Paper:** *Sign Alternation of the Six-Point Amplitude in the Amplituhedron at One and Two Loops*, [alphaXiv](https://www.alphaxiv.org/abs/2612.sign-alternation-six-point-amplitude-amplituhedron), DOI [10.83249/ajxw-yx08](https://doi.org/10.83249/ajxw-yx08) (27 December 2026). It joins Parts I and II.
 
 **Authors**
 
